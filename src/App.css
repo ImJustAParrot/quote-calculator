@@ -1,0 +1,99 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Roboto", sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+  color: #59301D;
+}
+
+.main-container {
+  width: 100%;
+  background: #FFFDF2;
+  border: 5px transparent black;
+  border-radius: 2rem;
+}
+
+.head-section {
+  text-align: center;
+  background: #FDD663;
+  margin-bottom: 1.2rem;
+  position: relative;
+  border-top-right-radius: 2rem;
+  border-top-left-radius: 2rem;
+  padding: 1.5rem;
+}
+
+.main-title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 0.2rem;
+}
+
+.main-subtitle {
+  font-size: 1.2rem;
+  font-weight: 400;
+  margin: 0 auto;
+  padding: 0.4rem 1.5rem;
+}
+
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: center;
+  align-items: stretch;
+  padding: 2.5rem 2rem;
+}
+
+.card{
+  flex: 1;
+  min-width: 250px;
+  max-width: 300px; 
+  background: #FFFBE9;
+  border: 0.1px solid #D4CBAF;
+  border-radius: 1rem;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  transition: transform 0.3s ease;
+  padding: 2rem;
+  aspect-ratio: 1 / 1;
+  padding-bottom: 0;
+}
+
+.card:hover{
+  transform: scale(1.05, 1.08);
+  background: #FDD663;
+}
+
+.card-img-wrapper {
+  width: 100%;
+  flex: 1;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 0;
+}
+
+.card-img{
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+  margin-bottom: 0;
+}
+
+.card-title{
+  text-align: center;
+  padding: 1.5rem 1rem;
+}
